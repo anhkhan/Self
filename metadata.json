@@ -1,0 +1,6 @@
+{
+  "name": "Document Print Studio",
+  "description": "All kind of documents print ready — smart scanner, 4-corner perspective crop, magic enhancement, upscaling, and multi-page PDF print studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
